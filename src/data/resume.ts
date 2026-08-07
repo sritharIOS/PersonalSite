@@ -89,7 +89,7 @@ export const profile: Profile = {
   email: 'srithar21@gmail.com',
   phone: '682-307-9577',
   links: {
-    linkedin: 'https://linkedin.com/in/REPLACE_ME',
+    linkedin: 'https://www.linkedin.com/in/srithar-rajendran-481b3321/',
     github: 'https://github.com/srithar21',
     medium: 'https://medium.com/@srithar21',
   },
