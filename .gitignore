@@ -149,3 +149,6 @@ vite.config.ts.timestamp-*
 
 # Stray build-output renames from sandbox rebuild workarounds
 /dist_old_*/
+
+# Stray file renames from sandbox overwrite workarounds (EPERM on direct overwrite)
+public/resume_old_*.pdf
