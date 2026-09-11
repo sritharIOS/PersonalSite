@@ -298,7 +298,7 @@ export const projects: Project[] = [
   {
     slug: 'ai-agents-supply-chain',
     title: 'Building AI agents for enterprise supply chains',
-    company: 'Ascendion — Fullstack Senior Software Engineer',
+    company: 'Belk — Fullstack Lead Software Engineer',
     timeframe: '2025 – Present',
     problem:
       'Enterprise supply chain and warehouse teams needed inventory, vendor, and shipment decisions automated across multiple distribution centers — without losing human oversight.',
@@ -311,7 +311,25 @@ export const projects: Project[] = [
     tags: ['MCP', 'LLM Tool-Calling', 'Kafka', 'Spring Boot'],
     links: [],
     image: '/projects/ascendion-ai-agent.png',
-    companyLogo: '/logos/ascendion.png',
+    companyLogo: '/logos/belk.png',
+  },
+  {
+    slug: 'belk-mobile-app',
+    title: "Scaling Belk's omnichannel mobile app to 3M+ shoppers",
+    company: 'Belk — Fullstack Lead Software Engineer',
+    timeframe: '2025 – Present',
+    problem:
+      'Belk needed a React Native mobile app that could support full omnichannel retail — product discovery, cart, checkout, financing, and content — reliably at scale for 3M+ iOS and Android users.',
+    approach: [
+      'Integrated Salesforce Commerce Cloud (SFCC) to power product discovery, catalog, pricing, promotions, cart, checkout, and order experiences.',
+      'Integrated Contentstack CMS so business teams could manage customer-facing content without shipping a new app release, and Synchrony to support in-app retail financing and credit experiences.',
+      'Wired in Dynatrace for distributed observability, Quantum Metric to analyze real user journeys and conversion friction, and Firebase Crashlytics for real-time crash monitoring across the app.',
+      'Improved React Native performance through optimized rendering, state management, list virtualization, and component architecture, partnering with backend, QA, and DevOps across the full delivery lifecycle.',
+    ],
+    impact: 'Shipped and operated a high-traffic omnichannel mobile app serving 3M+ users, with full observability and analytics coverage from commerce to crash reporting.',
+    tags: ['React Native', 'Salesforce Commerce Cloud', 'Contentstack', 'Synchrony', 'Dynatrace', 'Quantum Metric'],
+    links: [],
+    companyLogo: '/logos/belk.png',
   },
   {
     slug: 'confiora',
@@ -336,17 +354,20 @@ export const projects: Project[] = [
 
 export const experience: ExperienceItem[] = [
   {
-    company: 'Ascendion Inc',
-    location: 'Remote',
-    role: 'Fullstack Senior Software Engineer (Contract)',
+    company: 'Belk',
+    location: 'Charlotte',
+    role: 'Fullstack Lead Software Engineer',
     dates: 'Sept 2025 – Present',
     skills:
-      'Next.js, React, TypeScript, React Native, Spring Boot, Kotlin, PostgreSQL, SQL Server, Kafka, RabbitMQ, Monorepo (TurboRepo, pnpm), Prisma, Flyway, Docker, GitHub Actions, TanStack Query, Jest',
+      'Next.js, React, TypeScript, React Native, Spring Boot, Kotlin, PostgreSQL, SQL Server, Kafka, RabbitMQ, Salesforce Commerce Cloud, Contentstack, Synchrony, Dynatrace, Quantum Metric, Firebase Crashlytics, Monorepo (TurboRepo, pnpm), Prisma, Flyway, Docker, GitHub Actions, TanStack Query, Jest',
     bullets: [
       'Built Next.js, React, and React Native apps for enterprise supply chain operations across multiple distribution centers.',
       'Designed MCP-based AI agent workflows to automate inventory, vendor, and supply chain decisions.',
       'Scaled Spring Boot/Kotlin microservices for inventory, vendor routing, and shipment processing.',
       'Built Kafka event pipelines with retry logic and DLQs for high-volume, fault-tolerant processing.',
+      'Delivered a React Native mobile app for a major omnichannel retail platform serving 3M+ iOS and Android users.',
+      'Integrated Salesforce Commerce Cloud, Contentstack CMS, and Synchrony to support commerce, content, and retail financing experiences.',
+      'Used Dynatrace, Quantum Metric, and Firebase Crashlytics for performance monitoring, user behavior analytics, and crash stability.',
     ],
   },
   {
