@@ -7,10 +7,27 @@ const highlights = [
   'AI-assisted development',
   'AI agent workflows',
   'Test-driven development',
+  // Skills in the full-stack paragraph
+  'native iOS',
+  'Express.js',
+  'Spring Boot',
+  'Azure',
+  'Turborepo',
+  'pnpm',
+  'Vercel',
+  'Kafka',
+  'RabbitMQ',
+  // CI/CD tools in the fundamentals paragraph
+  'Bitrise',
+  'Azure DevOps',
+  'App Center',
 ]
 
+// Escape regex characters (e.g. the "." in Express.js) so phrases match literally.
+const escapeRegex = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+
 function renderWithHighlights(text: string) {
-  const pattern = new RegExp(`(${highlights.join('|')})`, 'g')
+  const pattern = new RegExp(`(${[...highlights].sort((a, b) => b.length - a.length).map(escapeRegex).join('|')})`, 'g')
   return text.split(pattern).map((part, i) =>
     highlights.includes(part) ? (
       <strong key={i} className="text-ink font-semibold">

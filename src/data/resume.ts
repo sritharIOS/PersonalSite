@@ -98,9 +98,9 @@ export const profile: Profile = {
     'Specializing in AI, fintech, and enterprise platforms powering millions of users.',
   summary: [
     "I build software where reliability isn't optional. For the past 14+ years, I've worked across fintech, banking, and enterprise platforms where every release impacts real customers—from mortgage payments and bank transfers to enterprise operations.",
-    "My career started in native iOS development, but today I work across the entire stack. I've led mobile platforms, built backend services with Express.js and Spring Boot, designed Azure cloud architectures, and developed distributed systems using Kafka and RabbitMQ. As a founding engineer at a fintech startup, I helped define the mobile, web, and API strategy that launched the company's first products.",
+    "My career started in native iOS development, but today I work across the entire stack. I've led mobile platforms, built backend services with Express.js and Spring Boot, designed Azure cloud architectures, set up Turborepo and pnpm monorepos with web apps deployed on Vercel, and developed distributed systems using Kafka and RabbitMQ. As a founding engineer at a fintech startup, I helped define the mobile, web, and API strategy that launched the company's first products.",
     "I enjoy solving platform-level problems: designing white-label architectures, modernizing authentication for millions of users, building large-scale notification platforms, and more recently, creating AI agent workflows that connect LLMs with enterprise systems to automate complex business decisions.",
-    "I also believe great engineering comes from strong fundamentals. Test-driven development, automated testing, CI/CD, observability, and security aren't afterthoughts—they're the foundation that allows teams to ship quickly with confidence. Whether I'm mentoring engineers or designing systems, my focus is on building software that's maintainable, scalable, and dependable.",
+    "I also believe great engineering comes from strong fundamentals. Test-driven development, automated testing, CI/CD pipelines (Bitrise, Azure DevOps, App Center), observability, and security aren't afterthoughts—they're the foundation that allows teams to ship quickly with confidence. Whether I'm mentoring engineers or designing systems, my focus is on building software that's maintainable, scalable, and dependable.",
     "Outside of work, I enjoy building products from scratch. My latest project, Confiora, explores how AI-assisted development can accelerate high-quality software delivery while maintaining a strong focus on privacy, user experience, and engineering discipline.",
   ],
   workAuthorization: 'H1B visa — transfer only, I-140 approved',
@@ -129,8 +129,9 @@ export const primarySkills: string[] = [
   'Agentic AI (MCP)',
   'TDD',
   'White-Label Architecture',
-  'TurboRepo',
+  'Turborepo',
   'pnpm',
+  'Vercel',
 ]
 
 // Project case studies — the heart of the portfolio. Each one tells a short
@@ -359,7 +360,7 @@ export const experience: ExperienceItem[] = [
     role: 'Fullstack Lead Software Engineer',
     dates: 'Sept 2025 – Present',
     skills:
-      'Next.js, React, TypeScript, React Native, Spring Boot, Kotlin, PostgreSQL, SQL Server, Kafka, RabbitMQ, Salesforce Commerce Cloud, Contentstack, Synchrony, Dynatrace, Quantum Metric, Firebase Crashlytics, Monorepo (TurboRepo, pnpm), Prisma, Flyway, Docker, GitHub Actions, TanStack Query, Jest',
+      'Next.js, React, TypeScript, React Native, Spring Boot, Kotlin, PostgreSQL, SQL Server, Kafka, RabbitMQ, Salesforce Commerce Cloud, Contentstack, Synchrony, Dynatrace, Quantum Metric, Firebase Crashlytics, Monorepo (Turborepo, pnpm), Prisma, Flyway, Docker, GitHub Actions, TanStack Query, Jest',
     bullets: [
       'Built Next.js, React, and React Native apps for enterprise supply chain operations across multiple distribution centers.',
       'Designed MCP-based AI agent workflows to automate inventory, vendor, and supply chain decisions.',
@@ -511,8 +512,9 @@ export const skillGroups: SkillGroup[] = [
     category: 'Architecture',
     skills: [
       'Monorepo',
-      'TurboRepo',
+      'Turborepo',
       'pnpm',
+      'Vercel',
       'Microservices',
       'Event-Driven Architecture',
       'White-Label / Multi-Tenant',
