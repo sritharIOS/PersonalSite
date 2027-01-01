@@ -111,7 +111,7 @@ export const stats: Stat[] = [
   { label: 'Users', value: '3M+' },
   { label: 'App Store rating uplift (CPB)', value: '2.0 → 4.9' },
   { label: 'Brands shipped from one codebase', value: '8' },
-  { label: 'Products Built from Scratch', value: '2' },
+  { label: 'Products Built from Scratch', value: '3' },
   { label: 'Series A Launch (Swell)', value: '$10M' },
 ]
 
@@ -122,7 +122,9 @@ export const primarySkills: string[] = [
   'Android',
   'TypeScript',
   'React',
+  'Next.js',
   'Express.js',
+  'NestJS',
   'Spring Boot',
   'Azure Cloud',
   'Kafka & RabbitMQ',
@@ -333,6 +335,34 @@ export const projects: Project[] = [
     companyLogo: '/logos/belk.png',
   },
   {
+    slug: 'melondesk',
+    title: 'MelonDesk: one platform for families, tutors and schools',
+    company: 'MelonDesk — Founder & Developer',
+    timeframe: 'Personal Project',
+    problem:
+      'Families juggling classes across several tutors and schools lose track of schedules, rides and makeup classes, while tutors manage attendance and rescheduling across spreadsheets and group chats.',
+    approach: [
+      'Built a web app, an iOS and Android app, and a shared NestJS API in one Turborepo and pnpm monorepo, all in TypeScript.',
+      'Parents see every class in one place, arrange rides and get push and local reminders, even offline, backed by encrypted offline storage.',
+      'Tutors manage attendance, rescheduling and makeup classes, with background jobs on Inngest and email through Resend.',
+      'Data and sign-in run on PostgreSQL on Supabase with Drizzle ORM, Supabase Auth, Realtime and Storage, with the API documented in OpenAPI/Swagger.',
+    ],
+    impact:
+      'Shipped web, iOS and Android apps from a single codebase, with automated tests (Jest, React Testing Library, Supertest, Maestro) and automated deployments through GitHub Actions, Vercel and Expo EAS.',
+    tags: [
+      'TypeScript',
+      'React',
+      'Next.js',
+      'React Native (Expo)',
+      'NestJS',
+      'PostgreSQL (Supabase)',
+      'Drizzle ORM',
+      'Tailwind CSS',
+      'Vercel',
+    ],
+    links: [{ label: 'Website', url: 'https://qa.melondesk.app' }],
+  },
+  {
     slug: 'confiora',
     title: 'Building a privacy-first iOS product from scratch',
     company: 'Confiora — Independent Build',
@@ -458,11 +488,11 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     category: 'Mobile & Frontend',
-    skills: ['React Native', 'TypeScript', 'React', 'Next.js', 'Swift', 'Kotlin', 'SwiftUI', 'Expo (EAS)'],
+    skills: ['React Native', 'TypeScript', 'React', 'Next.js', 'Swift', 'Kotlin', 'SwiftUI', 'Expo (EAS)', 'Expo Router', 'Tailwind CSS', 'shadcn/ui', 'Radix UI', 'TanStack Query', 'React Hook Form', 'Zod'],
   },
   {
     category: 'Backend & Data',
-    skills: ['Express.js', 'Spring Boot', 'NestJS', 'PostgreSQL', 'SQL Server', 'Prisma', 'GraphQL', 'REST APIs', 'Salesforce', 'DocuSign'],
+    skills: ['Express.js', 'Spring Boot', 'NestJS', 'PostgreSQL', 'Supabase', 'SQL Server', 'Prisma', 'Drizzle ORM', 'OpenAPI/Swagger', 'Inngest', 'Resend', 'GraphQL', 'REST APIs', 'Salesforce', 'DocuSign'],
   },
   {
     category: 'Cloud & Infrastructure',
@@ -490,6 +520,7 @@ export const skillGroups: SkillGroup[] = [
       'TDD (Unit, E2E, Integration)',
       'Jest',
       'React Testing Library',
+      'Supertest',
       'Detox',
       'Maestro',
       'XCTest',
